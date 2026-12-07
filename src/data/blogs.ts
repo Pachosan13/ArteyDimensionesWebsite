@@ -213,6 +213,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "oficina-productividad-panama",
     title: "5 Senales de que tu Oficina en Panama Esta Frenando la Productividad de tu Empresa",
+    seoTitle: "Oficina Poco Productiva en Panamá",
     metaDescription: "Descubre las 5 senales de que el diseno de tu oficina en Panama esta afectando la productividad de tu equipo y como solucionarlo con un rediseno inteligente.",
     targetKeyword: "diseno de oficinas",
     secondaryKeywords: ["remodelacion oficinas Panama", "diseno interior oficinas", "oficinas modernas Panama", "remodelacion de oficinas"],
